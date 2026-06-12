@@ -1,0 +1,7 @@
+twenty/
+node_modules/
+.twenty/
+dist/
+*.local
+*.docx
+~$*
